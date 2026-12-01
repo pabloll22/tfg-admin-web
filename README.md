@@ -11,8 +11,9 @@ Administration SPA built to digitize architectural floor plans into navigable to
 ### 🖥️ Interactive SVG Map Editor
 
 <!-- Sustituye esta ruta por una captura de la Figura 6.3 (el plano de la ETSII con los nodos y balizas) -->
-![SVG Map Editor Preview](<img width="709" height="322" alt="admin_editor_mapas" src="https://github.com/user-attachments/assets/e18c2bec-d222-4cb4-a8dd-28e50c129b11" />
-)
+### 🖥️ Interactive SVG Map Editor
+
+![SVG Map Editor Preview](https://github.com/user-attachments/assets/e18c2bec-d222-4cb4-a8dd-28e50c129b11)
 
 ---
 
@@ -29,6 +30,3 @@ Administration SPA built to digitize architectural floor plans into navigable to
 
 * 📱 **Android Mobile App & Node.js Backend:** [TFG-Indoor-route-planning-via-mobile-application](https://github.com/pabloll22/TFG-Indoor-route-planning-via-mobile-application)
 
-npm install
-npm run dev
-```
