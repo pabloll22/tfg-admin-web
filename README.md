@@ -10,9 +10,6 @@ Administration SPA built to digitize architectural floor plans into navigable to
 
 ### 🖥️ Interactive SVG Map Editor
 
-<!-- Sustituye esta ruta por una captura de la Figura 6.3 (el plano de la ETSII con los nodos y balizas) -->
-### 🖥️ Interactive SVG Map Editor
-
 ![SVG Map Editor Preview](https://github.com/user-attachments/assets/e18c2bec-d222-4cb4-a8dd-28e50c129b11)
 
 ---
